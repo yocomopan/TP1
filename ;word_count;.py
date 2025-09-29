@@ -15,7 +15,7 @@ def count_word(chaine):
 
 
 # 1. The beginning, type anything you want. It will go into the variable phrase
-phrase = input("Type any text ")
+phrase = input("Type any text: ")
 
 # 2 & 3. Sends phrase and its data to the function, and receives it after transformation
 count_word(phrase)
